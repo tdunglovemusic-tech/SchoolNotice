@@ -1,0 +1,1 @@
+console.log("SchoolNotice v0.1");
