@@ -7,6 +7,9 @@
 
     <title>SchoolNotice</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -16,50 +19,77 @@
         <div class="logo">SchoolNotice</div>
 
         <div class="nav-links">
-            <a href="#" class="is-active" aria-current="page">Trang chủ
-                <span class="nav-tooltip" role="tooltip">Bạn đang ở Trang chủ rồi :D</span>
+            <a href="index.html" class="is-active" aria-current="page">Trang chủ
+                <span class="nav-tooltip" role="tooltip">Bạn đã ở trang này rồi :D</span>
             </a>
-            <a href="#">Liên hệ</a>
+            <a href="contact.html">Liên hệ</a>
+            <a href="teacher.html" class="nav-teacher">Dành cho giáo viên</a>
         </div>
     </nav>
 
     <main>
 
         <section class="hero">
-            <h1>Trường Học Của Chúng Ta</h1>
-            <p>Nơi cập nhật thông báo, lịch học và hoạt động.</p>
+            <a class="hero-action" href="#filters">Tìm dặn dò cho bạn</a>
         </section>
 
-        <section class="card">
-            <h2>📢 Thông báo mới</h2>
+        <section class="introduction" aria-labelledby="introduction-title">
+            <aside class="intro-card" aria-label="Nhanh và tiện">
+                <span>NHANH</span>
+                <strong>&amp;</strong>
+                <span>TIỆN</span>
+            </aside>
 
-            <ul>
-                <li>Tuần này có kiểm tra 15 phút môn Toán.</li>
-                <li>Thứ Sáu sinh hoạt lớp cuối buổi.</li>
-                <li>Nộp bài tập trước 21:00 Chủ Nhật.</li>
-            </ul>
-
+            <div class="intro-content">
+                <h1 id="introduction-title">Không bỏ lỡ bất kỳ dặn dò quan trọng nào.</h1>
+                <p>SchoolNotice giúp học sinh nhanh chóng tìm kiếm thông báo, lịch học và những điều cần nhớ từ giáo viên chỉ với vài thao tác đơn giản.</p>
+            </div>
         </section>
 
-        <section class="card">
+        <section class="filter-section" id="filters" aria-labelledby="filters-title">
+            <h1 id="filters-title">Tìm dặn dò</h1>
+            <p class="todo-note">TODO: Tạo file JSON lưu dữ liệu hoặc setup Firebase/database để lưu thông báo thật.</p>
 
-            <h2>📅 Lịch học</h2>
+            <form class="filter-form">
+                <div class="filter-group">
+                    <label for="school-filter">Trường</label>
+                    <div class="custom-select">
+                        <button id="school-filter" class="select-trigger" type="button" aria-expanded="false" aria-controls="school-options">
+                            <span>Chọn trường</span>
+                        </button>
+                        <ul id="school-options" class="select-options" role="listbox" aria-label="Trường">
+                            <li><button type="button" role="option" data-value="Trường A">Trường A</button></li>
+                            <li><button type="button" role="option" data-value="Trường B">Trường B</button></li>
+                        </ul>
+                    </div>
+                </div>
 
-            <ul>
-                <li>Thứ Hai: Toán, Văn, Anh</li>
-                <li>Thứ Ba: Lý, Hóa, Sinh</li>
-                <li>Thứ Tư: Tin học, Thể dục</li>
-            </ul>
+                <div class="filter-group">
+                    <label for="class-filter">Lớp</label>
+                    <div class="custom-select">
+                        <button id="class-filter" class="select-trigger" type="button" aria-expanded="false" aria-controls="class-options">
+                            <span>Chọn lớp</span>
+                        </button>
+                        <ul id="class-options" class="select-options" role="listbox" aria-label="Lớp">
+                            <li><button type="button" role="option" data-value="10A">10A</button></li>
+                            <li><button type="button" role="option" data-value="10B">10B</button></li>
+                        </ul>
+                    </div>
+                </div>
 
-        </section>
-
-        <section class="card">
-
-            <h2>☎ Liên hệ</h2>
-
-            <p>Email: lienhe@truonghoc.edu.vn</p>
-            <p>Điện thoại: 0123 456 789</p>
-
+                <div class="filter-group">
+                    <label for="date-filter">Ngày</label>
+                    <div class="custom-select">
+                        <button id="date-filter" class="select-trigger" type="button" aria-expanded="false" aria-controls="date-options">
+                            <span>Chọn ngày</span>
+                        </button>
+                        <ul id="date-options" class="select-options" role="listbox" aria-label="Ngày">
+                            <li><button type="button" role="option" data-value="Mới nhất">Mới nhất</button></li>
+                            <li><button type="button" role="option" data-value="01/01/2026">01/01/2026</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </form>
         </section>
 
     </main>
