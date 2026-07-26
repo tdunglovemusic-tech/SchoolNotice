@@ -72,9 +72,20 @@
                 </div>
             </div>
         </section>
+
+        <section class="teacher-login-card" aria-labelledby="login-title">
+            <h2 id="login-title">Đăng nhập để tiếp tục</h2>
+            <p>Đăng nhập để quản lý dặn dò và cấu hình lớp học của bạn.</p>
+            <div class="login-actions">
+                <button class="oauth-button google-button" type="button" data-provider="google">Tiếp tục với Google</button>
+                <button class="oauth-button facebook-button" type="button" data-provider="facebook">Tiếp tục với Facebook</button>
+            </div>
+            <p id="auth-status" class="auth-status" role="status" aria-live="polite"></p>
+        </section>
     </main>
 
     <script src="script.js"></script>
+    <script type="module" src="auth.js"></script>
 </body>
 
 </html>

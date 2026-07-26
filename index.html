@@ -55,11 +55,10 @@
                     <label for="school-filter">Trường</label>
                     <div class="custom-select">
                         <button id="school-filter" class="select-trigger" type="button" aria-expanded="false" aria-controls="school-options">
-                            <span>Chọn trường</span>
+                            <span>THPT Bùi Thị Xuân</span>
                         </button>
                         <ul id="school-options" class="select-options" role="listbox" aria-label="Trường">
-                            <li><button type="button" role="option" data-value="Trường A">Trường A</button></li>
-                            <li><button type="button" role="option" data-value="Trường B">Trường B</button></li>
+                            <li><button type="button" role="option" data-value="THPT Bùi Thị Xuân">THPT Bùi Thị Xuân</button></li>
                         </ul>
                     </div>
                 </div>
@@ -68,9 +67,10 @@
                     <label for="class-filter">Lớp</label>
                     <div class="custom-select">
                         <button id="class-filter" class="select-trigger" type="button" aria-expanded="false" aria-controls="class-options">
-                            <span>Chọn lớp</span>
+                            <span>Tất cả lớp</span>
                         </button>
                         <ul id="class-options" class="select-options" role="listbox" aria-label="Lớp">
+                            <li><button type="button" role="option" data-value="">Tất cả lớp</button></li>
                             <li><button type="button" role="option" data-value="10A">10A</button></li>
                             <li><button type="button" role="option" data-value="10B">10B</button></li>
                         </ul>
@@ -92,9 +92,18 @@
             </form>
         </section>
 
+        <section class="notice-results" aria-labelledby="notices-title">
+            <div class="notice-results-heading">
+                <h2 id="notices-title">Dặn dò mới nhất</h2>
+                <p id="notice-status" role="status" aria-live="polite">Đang tải dặn dò...</p>
+            </div>
+            <div id="notice-list" class="notice-list" aria-live="polite"></div>
+        </section>
+
     </main>
 
     <script src="script.js"></script>
+    <script type="module" src="notices.js"></script>
 </body>
 
 </html>
